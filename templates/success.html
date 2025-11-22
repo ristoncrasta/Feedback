@@ -1,0 +1,21 @@
+<html lang ="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Success</title>
+</head>
+<body>
+    <div class="container success-box">
+        <h1>Thank You, {{ name }}!</h1>
+        <h2>Your feedback has been received.</h2>
+        <h3>All Feedbacks:</h3>
+        <ul>
+            {% for i in feedbacks %}
+                <li>{{ i[0] }} - {{ i[1] }}</li>
+            {% endfor %}
+        </ul>
+        <a href="/">Go back</a>
+    </div>
+</body>
+</html>
